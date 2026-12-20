@@ -1,0 +1,16 @@
+---
+title: Branches — Northgate Securities
+description: Branch addresses, dealer desk numbers and opening hours across Dhaka, Chattogram, Sylhet and Rajshahi.
+nav: contact
+---
+{{> page-hero img="7567223" crumb="Branches" h1="Find a Northgate branch" lead="Six offices across four cities. Walk in, or call the dealer desk during market hours."}}
+<section class="section"><div class="container-x" data-filter-scope>
+  <div class="flex flex-wrap gap-3" role="group" aria-label="Filter by city">
+    <button type="button" data-filter="all" aria-pressed="true" class="rounded-md border border-accent-500 bg-accent-500 px-4 py-2 text-sm font-semibold text-graphite-950">All cities</button>
+    <button type="button" data-filter="Dhaka" aria-pressed="false" class="rounded-md border border-white/15 px-4 py-2 text-sm font-semibold text-snow-200 hover:border-accent-400">Dhaka</button>
+    <button type="button" data-filter="Chattogram" aria-pressed="false" class="rounded-md border border-white/15 px-4 py-2 text-sm font-semibold text-snow-200 hover:border-accent-400">Chattogram</button>
+    <button type="button" data-filter="Sylhet" aria-pressed="false" class="rounded-md border border-white/15 px-4 py-2 text-sm font-semibold text-snow-200 hover:border-accent-400">Sylhet</button>
+    <button type="button" data-filter="Rajshahi" aria-pressed="false" class="rounded-md border border-white/15 px-4 py-2 text-sm font-semibold text-snow-200 hover:border-accent-400">Rajshahi</button>
+  </div>
+  <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">{{branches}}</div></div></section>
+{{> cta h2="Prefer to start online?" text="Open your BO account from home and visit only if you wish." b1="Open account" l1="open-account" b2="Contact" l2="contact"}}

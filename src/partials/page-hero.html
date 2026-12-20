@@ -1,0 +1,16 @@
+<section class="page-hero !bg-graphite-950 !pb-16 !pt-32 sm:!pb-24 sm:!pt-40">
+  <!-- background: trading image with artwork fallback, then dark overlays so text stays readable -->
+  <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+    <svg class="absolute inset-0 size-full text-accent-400/25" viewBox="0 0 320 200" fill="none" stroke="currentColor" preserveAspectRatio="none"><path d="M0 150 40 120 80 135 120 90 160 105 200 60 240 75 280 30 320 45" stroke-width="1.6"/><g stroke-width="1.2" class="text-bull/40"><path d="M40 110v35M80 125v30M120 80v35M160 95v30M200 50v35M240 65v30M280 20v35"/></g></svg>
+    <img src="{{px:{{img}}:1800}}" alt="" width="1800" height="900" loading="eager" onerror="this.remove()" class="absolute inset-0 size-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-r from-graphite-950 via-graphite-950/85 to-graphite-950/45"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-graphite-950 via-transparent to-graphite-950/60"></div>
+    <div class="bg-grid absolute inset-0 opacity-40"></div>
+  </div>
+  <div class="container-x relative">
+    <nav class="flex items-center gap-2 text-xs text-snow-300" aria-label="Breadcrumb"><a href="{{root}}index.html" class="hover:text-accent-300">Home</a><svg class="size-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 6 6 6-6 6"/></svg><span class="text-snow-50">{{crumb}}</span></nav>
+    <h1 class="mt-5 max-w-3xl text-[2.1rem] leading-[1.08] sm:text-5xl lg:text-[3.4rem]" data-aos="fade-up">{{h1}}</h1>
+    <p class="lead mt-5 max-w-2xl" data-aos="fade-up" data-aos-delay="80">{{lead}}</p>
+    <div class="mt-8 flex flex-wrap gap-3" data-aos="fade-up" data-aos-delay="140"><a href="{{root}}pages/open-account.html" class="btn btn-accent">{{icon:user}}Open account</a><a href="{{root}}pages/contact.html" class="btn btn-outline">{{icon:headset}}Talk to us</a></div>
+  </div>
+</section>

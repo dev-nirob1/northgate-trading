@@ -1,0 +1,29 @@
+{
+  "name": "northgate-securities",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium dark brokerage website template (Tailwind CLI v4, Preline, AOS, Swiper)",
+  "scripts": {
+    "vendor": "node scripts/copy-vendor.js",
+    "postinstall": "npm run vendor",
+    "pages": "node scripts/build-pages.js",
+    "pages:watch": "node scripts/build-pages.js --watch",
+    "demo-data": "node scripts/generate-demo-data.js",
+    "dev:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+    "dev:server": "browser-sync start --server --files \"*.html\" \"pages/*.html\" \"data/*.json\" \"assets/css/output.css\" \"assets/js/main.js\" --no-notify --no-open",
+    "dev": "npm run vendor && npm run pages && concurrently -k -n pages,css,server -c yellow,cyan,green \"npm:pages:watch\" \"npm:dev:css\" \"npm:dev:server\"",
+    "build": "npm run vendor && npm run pages && tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --minify"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "aos": "^2.3.4",
+    "browser-sync": "^3.0.4",
+    "concurrently": "^10.1.0",
+    "preline": "^5.1.0",
+    "swiper": "^14.5.0",
+    "tailwindcss": "^4.3.5"
+  }
+}

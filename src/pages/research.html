@@ -1,0 +1,23 @@
+---
+title: Research — Northgate Securities
+description: Market outlooks, company notes, IPO analysis and strategy articles from Northgate analysts.
+nav: research
+---
+{{> page-hero img="4960438" crumb="Research" h1="Independent research, written to be understood" lead="Market outlooks, company notes and investing guides from our analyst team. Educational, not personal advice."}}
+<section class="section">
+  <div class="container-x" data-filter-scope>
+    <div class="flex flex-wrap gap-3" role="group" aria-label="Filter research">
+      <button type="button" data-filter="all" aria-pressed="true" class="rounded-md border border-accent-500 bg-accent-500 px-4 py-2 text-sm font-semibold text-graphite-950">All</button>
+      <button type="button" data-filter="market" aria-pressed="false" class="rounded-md border border-white/15 px-4 py-2 text-sm font-semibold text-snow-200 transition hover:border-accent-400">Market outlook</button>
+      <button type="button" data-filter="company" aria-pressed="false" class="rounded-md border border-white/15 px-4 py-2 text-sm font-semibold text-snow-200 transition hover:border-accent-400">Company</button>
+      <button type="button" data-filter="ipo" aria-pressed="false" class="rounded-md border border-white/15 px-4 py-2 text-sm font-semibold text-snow-200 transition hover:border-accent-400">IPO</button>
+      <button type="button" data-filter="strategy" aria-pressed="false" class="rounded-md border border-white/15 px-4 py-2 text-sm font-semibold text-snow-200 transition hover:border-accent-400">Strategy</button>
+    </div>
+    <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+{{articles:grid}}
+    </div>
+  </div>
+</section>
+<section class="section-alt section"><div class="container-x"><div class="card flex flex-col items-start justify-between gap-6 p-8 md:flex-row md:items-center"><div class="max-w-xl"><h2 class="flex items-center gap-3 text-2xl"><span class="icon-box !size-10 shrink-0">{{icon:mail}}</span>Weekly wrap in your inbox</h2><p class="mt-2 text-sm text-snow-300/85">One email every Thursday after the close. Unsubscribe any time.</p></div>
+<form data-demo-form class="flex w-full max-w-md gap-3"><label class="sr-only" for="nl">Email</label><input id="nl" type="email" required placeholder="you@example.com" class="field flex-1" /><button class="btn btn-accent" type="submit">{{icon:send}}Subscribe</button></form></div><p data-form-ok class="mt-4 hidden text-sm text-bull">Thanks, you are on the list (demo form, nothing was sent).</p></div></section>
+{{> cta h2="Turn research into a plan" text="Our dealers can walk through any note with you before you trade." b1="Contact us" l1="contact" b2="Open account" l2="open-account"}}

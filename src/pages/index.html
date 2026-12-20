@@ -1,0 +1,174 @@
+---
+title: Northgate Securities — Your market, in one dashboard
+description: Licensed stockbroker on the Dhaka and Chittagong stock exchanges. Trade, track your portfolio, read research and open a BO account online.
+nav: index
+---
+<section class="relative overflow-hidden pt-28 sm:pt-32">
+  <div class="bg-grid pointer-events-none absolute inset-0 opacity-60"></div>
+  <div class="glow-accent pointer-events-none absolute left-1/2 top-0 size-[60rem] -translate-x-1/2 -translate-y-1/2"></div>
+  <div class="container-x relative">
+    <div class="mx-auto max-w-3xl text-center">
+      <p class="num inline-flex items-center gap-2 rounded-md border border-white/10 bg-graphite-900 px-3 py-1.5 text-[11px] uppercase tracking-[0.16em] text-snow-300" data-aos="fade-up"><span class="size-1.5 rounded-full bg-accent-400"></span>DSE &amp; CSE member broker</p>
+      <h1 class="mt-6 text-[2.5rem] leading-[1.05] sm:text-6xl lg:text-[4.2rem]" data-aos="fade-up" data-aos-delay="60">Your market, your money, <span class="accent-text">one dashboard.</span></h1>
+      <p class="lead mx-auto mt-6 max-w-2xl" data-aos="fade-up" data-aos-delay="120">Place orders, watch your portfolio and read research from a single screen. Fees are shown before you confirm and delayed data is labelled as delayed.</p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3" data-aos="fade-up" data-aos-delay="180"><a href="{{root}}pages/open-account.html" class="btn btn-accent">Open BO account</a><a href="{{root}}pages/markets.html" class="btn btn-outline">Explore markets</a></div>
+    </div>
+
+    <!-- app frame -->
+    <div class="app-frame mt-14" data-aos="fade-up" data-aos-delay="240" data-chart-group>
+      <div class="app-bar">
+        <span class="flex gap-1.5" aria-hidden="true"><i class="size-2.5 rounded-full bg-white/15"></i><i class="size-2.5 rounded-full bg-white/15"></i><i class="size-2.5 rounded-full bg-white/15"></i></span>
+        <div class="num mx-auto hidden rounded-md border border-white/10 bg-graphite-950 px-4 py-1 text-[11px] text-snow-300 sm:block">Northgate dashboard</div>
+        <span class="num ml-auto text-[11px] text-snow-300/70" data-asof-short>—</span>
+      </div>
+      <div class="grid lg:grid-cols-[64px_1fr_320px]">
+        <aside class="hidden flex-col items-center gap-2 border-r border-white/[0.08] py-4 lg:flex" aria-hidden="true">
+          <span class="grid size-10 place-items-center rounded-md bg-accent-400/15 text-accent-300"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 13h6V4H4zM14 20h6V4h-6zM4 20h6v-3H4z"/></svg></span>
+          <span class="grid size-10 place-items-center rounded-md text-snow-300"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></span>
+          <span class="grid size-10 place-items-center rounded-md text-snow-300"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg></span>
+          <span class="grid size-10 place-items-center rounded-md text-snow-300"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></span>
+        </aside>
+
+        <div class="min-w-0 border-b border-white/[0.08] p-5 sm:p-6 lg:border-b-0 lg:border-r">
+          <div class="flex flex-wrap items-start justify-between gap-4">
+            <div><p class="text-xs text-snow-300">Portfolio value</p><p class="num mt-1 text-3xl text-snow-50 sm:text-4xl" id="pv">—</p></div>
+            <div class="flex gap-px overflow-hidden rounded-md border border-white/10" role="group" aria-label="Chart range"><button type="button" data-range="1D" class="num px-3 py-1.5 text-xs text-snow-200">1D</button><button type="button" data-range="1W" class="num px-3 py-1.5 text-xs text-snow-200">1W</button><button type="button" data-range="1M" class="num px-3 py-1.5 text-xs text-snow-200">1M</button><button type="button" data-range="1Y" class="num px-3 py-1.5 text-xs text-snow-200">1Y</button></div>
+          </div>
+          <div class="relative mt-4 h-60 sm:h-80 lg:h-[22rem]" data-chart="PORTFOLIO" data-neutral></div>
+          <div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div class="rounded-md border border-white/[0.08] bg-graphite-950 p-3" data-index="DSEX"><p class="num text-[10px] uppercase tracking-[0.14em] text-snow-300">DSEX</p><p class="num mt-1 text-base text-snow-50" data-f="value">—</p><p class="num text-xs" data-f="pct-text"></p></div>
+            <div class="rounded-md border border-white/[0.08] bg-graphite-950 p-3" data-index="DS30"><p class="num text-[10px] uppercase tracking-[0.14em] text-snow-300">DS30</p><p class="num mt-1 text-base text-snow-50" data-f="value">—</p><p class="num text-xs" data-f="pct-text"></p></div>
+            <div class="rounded-md border border-white/[0.08] bg-graphite-950 p-3" data-index="DSES"><p class="num text-[10px] uppercase tracking-[0.14em] text-snow-300">DSES</p><p class="num mt-1 text-base text-snow-50" data-f="value">—</p><p class="num text-xs" data-f="pct-text"></p></div>
+            <div class="rounded-md border border-white/[0.08] bg-graphite-950 p-3" data-index="CSEASI"><p class="num text-[10px] uppercase tracking-[0.14em] text-snow-300">CSE ASI</p><p class="num mt-1 text-base text-snow-50" data-f="value">—</p><p class="num text-xs" data-f="pct-text"></p></div>
+          </div>
+        </div>
+
+        <div class="min-w-0 divide-y divide-white/[0.08]">
+          <div class="p-5" data-calc="brokerage">
+            <p class="flex items-center gap-2 font-display text-base text-snow-50">{{icon:send}}Order ticket</p>
+            <p class="mt-1 text-xs text-snow-300">Estimate the fee before you trade.</p>
+            <div class="mt-4 grid grid-cols-2 gap-3">
+              <div><label class="label" for="ot-p">Price ৳</label><input id="ot-p" placeholder="e.g. 150" name="price" type="number" min="1" value="150" class="field !py-2" /></div>
+              <div><label class="label" for="ot-q">Qty</label><input id="ot-q" placeholder="e.g. 500" name="qty" type="number" min="1" value="500" class="field !py-2" /></div>
+            </div>
+            <div class="mt-3"><label class="label" for="ot-t">Tier</label><select id="ot-t" name="tier" class="field !py-2"><option value="retail">Retail 0.40%</option><option value="premier" selected>Premier 0.30%</option><option value="institutional">Institutional 0.20%</option></select></div>
+            <dl class="num mt-4 space-y-2 text-xs"><div class="flex justify-between"><dt class="text-snow-300">Value</dt><dd class="text-snow-50" data-out="value"></dd></div><div class="flex justify-between"><dt class="text-snow-300">Fee</dt><dd class="text-snow-50" data-out="fee"></dd></div><div class="flex justify-between border-t border-white/10 pt-2 text-sm"><dt class="text-snow-200">Total</dt><dd class="text-accent-300" data-out="total"></dd></div></dl>
+            <a href="{{root}}pages/client-login.html" class="btn btn-accent mt-4 w-full !py-2.5">Log in to trade</a>
+          </div>
+          <div class="hidden lg:block"><div class="pane-head"><span>Watchlist</span><span class="text-snow-300/60">LTP · Chg%</span></div><ul data-watch class="max-h-64 overflow-hidden"></ul></div>
+        </div>
+      </div>
+      <div class="overflow-hidden border-t border-white/[0.08] bg-graphite-950 [mask-image:linear-gradient(90deg,transparent,#000_3%,#000_97%,transparent)]"><div data-ticker class="num flex w-max animate-marquee items-center gap-10 whitespace-nowrap py-2.5 text-xs text-snow-300"><span class="skeleton h-3 w-96"></span></div></div>
+    </div>
+    <p class="num mt-3 text-center text-[11px] text-snow-300/60" data-asof>Loading…</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x">
+    <div class="max-w-2xl" data-aos="fade-up"><p class="kicker">Platform</p><h2 class="h-section mt-5">Everything an investor needs, laid out like an app</h2></div>
+    <div class="mt-12 grid gap-4 md:grid-cols-6">
+      <article class="tile tile-hover md:col-span-3 md:row-span-2" data-aos="fade-up"><div class="flex items-center gap-3"><span class="icon-box !size-10 shrink-0">{{icon:chart}}</span><span class="tag">Trade</span></div><h3 class="mt-5 text-2xl">Orders on DSE and CSE</h3><p class="mt-3 max-w-md text-sm leading-relaxed text-snow-300">Market, limit and stop orders from web, mobile or the dealer desk. Every order shows its fee before you confirm and settles T+2.</p>
+        <div class="mt-8 overflow-hidden rounded-md border border-white/[0.08] bg-graphite-950"><table class="data-table w-full text-xs"><thead><tr><th>Order</th><th>Symbol</th><th class="text-right">Qty</th><th class="text-right">Status</th></tr></thead><tbody><tr><td>Buy</td><td>GP</td><td class="text-right">200</td><td class="text-right text-bull">Filled</td></tr><tr><td>Buy</td><td>BRACBANK</td><td class="text-right">1,000</td><td class="text-right text-bull">Filled</td></tr><tr><td>Sell</td><td>ROBI</td><td class="text-right">500</td><td class="text-right text-accent-300">Working</td></tr></tbody></table></div></article>
+      <article class="tile tile-hover md:col-span-3" data-aos="fade-up" data-aos-delay="80"><div class="flex items-center gap-3"><span class="icon-box !size-10 shrink-0">{{icon:book}}</span><span class="tag">Research</span></div><h3 class="mt-5 text-xl">Notes written to be understood</h3><p class="mt-2 text-sm leading-relaxed text-snow-300">Outlooks, company notes and a weekly wrap, with conflicts disclosed.</p><a href="{{root}}pages/research.html" class="link-arrow mt-5 !text-xs">Read research</a></article>
+      <article class="tile tile-hover md:col-span-2" data-aos="fade-up" data-aos-delay="120"><div class="flex items-center gap-3"><span class="icon-box !size-10 shrink-0">{{icon:upload}}</span><span class="tag">IPO</span></div><h3 class="mt-5 text-xl">Apply in two taps</h3><p class="mt-2 text-sm leading-relaxed text-snow-300">Track allotment and refunds.</p></article>
+      <article class="tile tile-hover md:col-span-1" data-aos="fade-up" data-aos-delay="160"><div class="flex items-center gap-3"><span class="icon-box !size-10 shrink-0">{{icon:percent}}</span><span class="tag">Fees</span></div><p class="num mt-5 text-3xl text-accent-300" data-count="0.20" data-decimals="2" data-suffix="%">0</p><p class="mt-2 text-xs text-snow-300">lowest tier</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt section">
+  <div class="container-x">
+    <div class="flex flex-wrap items-end justify-between gap-6" data-aos="fade-up"><div><p class="kicker">Markets</p><h2 class="h-section mt-5">Today on the exchange</h2></div><a href="{{root}}pages/markets.html" class="link-arrow">Full market view</a></div>
+    <div class="mt-12 grid gap-4 lg:grid-cols-3">
+      <div class="pane" data-aos="fade-up">
+        <nav class="flex border-b border-white/[0.09] px-2" role="tablist" aria-label="Movers">
+          <button type="button" id="tab-g" data-hs-tab="#panel-g" aria-controls="panel-g" role="tab" class="hs-tab-active:border-accent-400 hs-tab-active:text-accent-300 active border-b-2 border-transparent px-4 py-3.5 text-sm font-semibold text-snow-300 transition">Gainers</button>
+          <button type="button" id="tab-l" data-hs-tab="#panel-l" aria-controls="panel-l" role="tab" class="hs-tab-active:border-accent-400 hs-tab-active:text-accent-300 border-b-2 border-transparent px-4 py-3.5 text-sm font-semibold text-snow-300 transition">Losers</button>
+          <button type="button" id="tab-a" data-hs-tab="#panel-a" aria-controls="panel-a" role="tab" class="hs-tab-active:border-accent-400 hs-tab-active:text-accent-300 border-b-2 border-transparent px-4 py-3.5 text-sm font-semibold text-snow-300 transition">Active</button>
+        </nav>
+        <div id="panel-g" role="tabpanel" aria-labelledby="tab-g" class="px-5"><ul data-movers="gainers"></ul></div>
+        <div id="panel-l" class="hidden px-5" role="tabpanel" aria-labelledby="tab-l"><ul data-movers="losers"></ul></div>
+        <div id="panel-a" class="hidden px-5" role="tabpanel" aria-labelledby="tab-a"><ul data-movers="active"></ul></div>
+      </div>
+      <div class="pane" data-aos="fade-up" data-aos-delay="80"><div class="pane-head"><span>Sectors</span><span class="text-snow-300/60">% change</span></div><div class="grid auto-rows-fr grid-cols-2 gap-1.5 p-3" data-sectors></div></div>
+      <div class="flex flex-col gap-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="tile" data-breadth><p class="text-xs text-snow-300">Market breadth</p><div class="mt-4 flex h-2 overflow-hidden rounded bg-white/10"><span data-bar class="bg-bull"></span><span data-bar class="bg-snow-300/40"></span><span data-bar class="bg-bear"></span></div><dl class="num mt-4 grid grid-cols-3 text-sm"><div><dt class="text-xs text-bull">Up</dt><dd class="mt-1 text-xl text-snow-50" data-f="adv">—</dd></div><div><dt class="text-xs text-snow-300">Flat</dt><dd class="mt-1 text-xl text-snow-50" data-f="unch">—</dd></div><div><dt class="text-xs text-bear">Down</dt><dd class="mt-1 text-xl text-snow-50" data-f="dec">—</dd></div></dl></div>
+        <div class="tile" data-turnover><p class="text-xs text-snow-300">Turnover</p><p class="num mt-3 text-3xl text-snow-50" data-f="value">—</p><p class="num mt-1 text-sm text-snow-300" data-f="volume">—</p></div>
+        <div class="tile flex-1"><p class="text-xs text-snow-300">IPO calendar</p><div class="-mx-2 mt-2 overflow-x-auto"><table class="data-table w-full min-w-[300px] text-xs"><tbody data-ipos data-compact></tbody></table></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x">
+    <div class="max-w-2xl" data-aos="fade-up"><p class="kicker">Get started</p><h2 class="h-section mt-5">Live in four steps</h2></div>
+    <ol class="mt-12 grid gap-4 md:grid-cols-4">
+      <li class="tile" data-aos="fade-up"><div class="flex items-center justify-between"><span class="icon-box !size-10 shrink-0">{{icon:user}}</span><span class="num text-sm text-accent-400">01</span></div><h3 class="mt-6 text-lg">Apply</h3><p class="mt-2 text-sm text-snow-300">NID, photo and bank details online.</p></li>
+      <li class="tile" data-aos="fade-up" data-aos-delay="80"><div class="flex items-center justify-between"><span class="icon-box !size-10 shrink-0">{{icon:shield}}</span><span class="num text-sm text-accent-400">02</span></div><h3 class="mt-6 text-lg">Verify</h3><p class="mt-2 text-sm text-snow-300">Short video call activates your BO account.</p></li>
+      <li class="tile" data-aos="fade-up" data-aos-delay="160"><div class="flex items-center justify-between"><span class="icon-box !size-10 shrink-0">{{icon:bank}}</span><span class="num text-sm text-accent-400">03</span></div><h3 class="mt-6 text-lg">Fund</h3><p class="mt-2 text-sm text-snow-300">Transfer from your own bank account.</p></li>
+      <li class="tile" data-aos="fade-up" data-aos-delay="240"><div class="flex items-center justify-between"><span class="icon-box !size-10 shrink-0">{{icon:chart}}</span><span class="num text-sm text-accent-400">04</span></div><h3 class="mt-6 text-lg">Trade</h3><p class="mt-2 text-sm text-snow-300">Search a security, see the fee, place the order.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section-alt section">
+  <div class="container-x">
+    <div class="flex flex-wrap items-end justify-between gap-6" data-aos="fade-up"><div><p class="kicker">Research</p><h2 class="h-section mt-5">Latest from our analysts</h2></div>
+      <div class="flex gap-3"><button type="button" class="research-prev icon-btn" aria-label="Previous"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="research-next icon-btn" aria-label="Next"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+    <div class="swiper swiper-research mt-12" data-aos="fade-up"><div class="swiper-wrapper">
+{{articles:slider}}
+    </div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x grid gap-10 lg:grid-cols-[360px_1fr] lg:gap-14">
+    <div data-aos="fade-up">
+      <p class="kicker">Clients</p>
+      <h2 class="h-section mt-5">Investors who stayed, and why</h2>
+      <p class="lead mt-5">Investors share why they opened an account and why they stayed.</p>
+      <dl class="mt-8 grid grid-cols-2 gap-3">
+        <div class="tile !p-5"><dt class="flex items-center gap-2 text-xs text-snow-300">{{icon:user:size-4}}Retention</dt><dd class="num mt-2 text-2xl text-snow-50">94%</dd></div>
+        <div class="tile !p-5"><dt class="flex items-center gap-2 text-xs text-snow-300">{{icon:headset:size-4}}Call-back</dt><dd class="num mt-2 text-2xl text-snow-50">&lt; 1 hr</dd></div>
+      </dl>
+      <div class="mt-8 flex gap-3"><button type="button" class="testimonial-prev icon-btn" aria-label="Previous testimonial"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="testimonial-next icon-btn" aria-label="Next testimonial"><svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    </div>
+    <div class="swiper swiper-testimonials min-w-0 w-full" data-aos="fade-up" data-aos-delay="100"><div class="swiper-wrapper">
+      <figure class="swiper-slide !h-auto"><div class="tile flex h-full flex-col justify-between !p-8 sm:!p-10">
+        <div>{{icon:quote:size-9 text-accent-400/60}}<blockquote class="mt-6 font-display text-2xl leading-snug text-snow-50 sm:text-[1.9rem]">Fees are shown before I confirm an order and my dealer calls back the same hour. That is all I wanted.</blockquote></div>
+        <figcaption class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
+          <div class="flex items-center gap-4"><span class="relative grid size-14 shrink-0 place-items-center overflow-hidden rounded-full border border-white/10 bg-graphite-700 font-display text-lg text-accent-300">MA<img src="{{px:29995646:200}}" alt="Mahmuda Akter" width="56" height="56" loading="lazy" onerror="this.remove()" class="absolute inset-0 size-full object-cover" /></span><div><p class="text-sm font-semibold text-snow-50">Mahmuda Akter</p><p class="text-xs text-snow-300">Schoolteacher, Dhaka</p></div></div>
+          <span class="num inline-flex items-center gap-2 rounded-md border border-accent-400/30 px-3 py-1.5 text-[11px] uppercase tracking-[0.14em] text-accent-300">{{icon:shield:size-4}}Verified client</span>
+        </figcaption></div></figure>
+      <figure class="swiper-slide !h-auto"><div class="tile flex h-full flex-col justify-between !p-8 sm:!p-10">
+        <div>{{icon:quote:size-9 text-accent-400/60}}<blockquote class="mt-6 font-display text-2xl leading-snug text-snow-50 sm:text-[1.9rem]">The research explains the numbers instead of hiding behind jargon. I finally understand what P/E means.</blockquote></div>
+        <figcaption class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
+          <div class="flex items-center gap-4"><span class="relative grid size-14 shrink-0 place-items-center overflow-hidden rounded-full border border-white/10 bg-graphite-700 font-display text-lg text-accent-300">RI<img src="{{px:38758068:200}}" alt="Rafiq Islam" width="56" height="56" loading="lazy" onerror="this.remove()" class="absolute inset-0 size-full object-cover" /></span><div><p class="text-sm font-semibold text-snow-50">Rafiq Islam</p><p class="text-xs text-snow-300">Engineer, Chattogram</p></div></div>
+          <span class="num inline-flex items-center gap-2 rounded-md border border-accent-400/30 px-3 py-1.5 text-[11px] uppercase tracking-[0.14em] text-accent-300">{{icon:shield:size-4}}Verified client</span>
+        </figcaption></div></figure>
+      <figure class="swiper-slide !h-auto"><div class="tile flex h-full flex-col justify-between !p-8 sm:!p-10">
+        <div>{{icon:quote:size-9 text-accent-400/60}}<blockquote class="mt-6 font-display text-2xl leading-snug text-snow-50 sm:text-[1.9rem]">I applied for an IPO from my phone on the last day and the allotment status was clear afterwards.</blockquote></div>
+        <figcaption class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
+          <div class="flex items-center gap-4"><span class="relative grid size-14 shrink-0 place-items-center overflow-hidden rounded-full border border-white/10 bg-graphite-700 font-display text-lg text-accent-300">SK<img src="{{px:4428045:200}}" alt="Sadia Karim" width="56" height="56" loading="lazy" onerror="this.remove()" class="absolute inset-0 size-full object-cover" /></span><div><p class="text-sm font-semibold text-snow-50">Sadia Karim</p><p class="text-xs text-snow-300">Designer, Sylhet</p></div></div>
+          <span class="num inline-flex items-center gap-2 rounded-md border border-accent-400/30 px-3 py-1.5 text-[11px] uppercase tracking-[0.14em] text-accent-300">{{icon:shield:size-4}}Verified client</span>
+        </figcaption></div></figure>
+      <figure class="swiper-slide !h-auto"><div class="tile flex h-full flex-col justify-between !p-8 sm:!p-10">
+        <div>{{icon:quote:size-9 text-accent-400/60}}<blockquote class="mt-6 font-display text-2xl leading-snug text-snow-50 sm:text-[1.9rem]">Margin rules were explained twice before I signed. I valued that more than any promotion.</blockquote></div>
+        <figcaption class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
+          <div class="flex items-center gap-4"><span class="relative grid size-14 shrink-0 place-items-center overflow-hidden rounded-full border border-white/10 bg-graphite-700 font-display text-lg text-accent-300">KH<img src="{{px:34521428:200}}" alt="Kamal Hossain" width="56" height="56" loading="lazy" onerror="this.remove()" class="absolute inset-0 size-full object-cover" /></span><div><p class="text-sm font-semibold text-snow-50">Kamal Hossain</p><p class="text-xs text-snow-300">Business owner, Rajshahi</p></div></div>
+          <span class="num inline-flex items-center gap-2 rounded-md border border-accent-400/30 px-3 py-1.5 text-[11px] uppercase tracking-[0.14em] text-accent-300">{{icon:shield:size-4}}Verified client</span>
+        </figcaption></div></figure>
+    </div></div>
+  </div>
+</section>
+
+<section class="section-alt section">
+  <div class="container-x grid gap-12 lg:grid-cols-[1fr_1.6fr]">
+    <div data-aos="fade-up"><p class="kicker">FAQ</p><h2 class="h-section mt-5">New investor questions</h2><a href="{{root}}pages/contact.html" class="link-arrow mt-7">Ask a dealer</a></div>
+    <div data-aos="fade-up" data-aos-delay="80">{{faq:home}}</div>
+  </div>
+</section>
+
+{{> cta h2="Open your BO account today" text="Apply online in ten minutes. No account opening charge from us." b1="Open account" l1="open-account" b2="Fee calculator" l2="calculators"}}

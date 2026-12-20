@@ -1,0 +1,20 @@
+---
+title: Contact — Northgate Securities
+description: Call, email or visit Northgate Securities. Dealer desk hours, head office address and enquiry form.
+nav: contact
+---
+{{> page-hero img="6120177" crumb="Contact" h1="Talk to a person" lead="Dealer desks answer during market hours. Everything else is answered within one working day."}}
+<section class="section"><div class="container-x grid gap-12 lg:grid-cols-[1fr_1.3fr]">
+  <div class="space-y-6" data-aos="fade-right">
+    <div class="card flex gap-4 p-7"><span class="icon-box !size-10 shrink-0">{{icon:phone}}</span><div><p class="text-xs uppercase tracking-[0.16em] text-snow-300/70">Dealer desk</p><p class="num mt-2 text-xl text-snow-50">+880 2 5555 0100</p><p class="mt-1 text-sm text-snow-300">Sun–Thu, 10:00–14:30</p></div></div>
+    <div class="card flex gap-4 p-7"><span class="icon-box !size-10 shrink-0">{{icon:mail}}</span><div><p class="text-xs uppercase tracking-[0.16em] text-snow-300/70">Email</p><p class="mt-2 text-xl text-snow-50">support@northgate.example</p></div></div>
+    <div class="card flex gap-4 p-7"><span class="icon-box !size-10 shrink-0">{{icon:pin}}</span><div><p class="text-xs uppercase tracking-[0.16em] text-snow-300/70">Head office</p><p class="mt-2 text-snow-50">Level 9, Sample Tower, 12 Motijheel C/A, Dhaka 1000</p><a href="{{root}}pages/branches.html" class="link-arrow mt-4 !text-xs">All branches</a></div></div>
+  </div>
+  <div data-aos="fade-left"><form data-demo-form class="panel space-y-5 p-8"><h2 class="text-2xl">Send a message</h2>
+    <div class="grid gap-5 sm:grid-cols-2"><div><label class="label" for="k-n">Name</label><input id="k-n" placeholder="Your full name" class="field" required /></div><div><label class="label" for="k-e">Email</label><input id="k-e" placeholder="you@example.com" type="email" class="field" required /></div></div>
+    <div><label class="label" for="k-t">Topic</label><select id="k-t" class="field" required><option value="" disabled selected>Choose a topic</option><option>Opening an account</option><option>Trading support</option><option>Research</option><option>Other</option></select></div>
+    <div><label class="label" for="k-m">Message</label><textarea id="k-m" placeholder="How can we help you?" rows="5" class="field" required></textarea></div>
+    <button class="btn btn-accent" type="submit">{{icon:send}}Send message</button></form>
+    <p data-form-ok class="mt-4 hidden text-sm text-bull">Message received.</p></div>
+</div></section>
+<section class="section-alt section"><div class="container-x grid gap-14 lg:grid-cols-[1fr_1.4fr]"><div data-aos="fade-up"><p class="eyebrow">FAQ</p><h2 class="h-section mt-5">Before you write</h2></div><div data-aos="fade-up" data-aos-delay="100">{{faq:contact}}</div></div></section>

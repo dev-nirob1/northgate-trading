@@ -1,0 +1,31 @@
+<section class="section">
+  <div class="container-x">
+    <div class="relative overflow-hidden rounded-lg border border-accent-400/30 bg-graphite-900" data-aos="fade-up">
+      <div class="glow-accent pointer-events-none absolute -left-24 -top-40 size-[34rem]"></div>
+      <div class="bg-grid pointer-events-none absolute inset-0 opacity-30"></div>
+      <div class="relative grid gap-10 p-8 sm:p-12 lg:grid-cols-[1.15fr_1fr] lg:items-center">
+        <div>
+          <p class="kicker">Ready when you are</p>
+          <h2 class="mt-5 font-display text-3xl leading-tight sm:text-4xl lg:text-[2.6rem]">{{h2}}</h2>
+          <p class="lead mt-4 max-w-xl">{{text}}</p>
+          <ul class="mt-8 grid gap-4 sm:grid-cols-3">
+            <li class="flex items-start gap-3"><span class="icon-box !size-10 shrink-0">{{icon:clock}}</span><span class="text-sm leading-snug text-snow-200">Apply in about ten minutes</span></li>
+            <li class="flex items-start gap-3"><span class="icon-box !size-10 shrink-0">{{icon:shield}}</span><span class="text-sm leading-snug text-snow-200">No account opening charge from us</span></li>
+            <li class="flex items-start gap-3"><span class="icon-box !size-10 shrink-0">{{icon:headset}}</span><span class="text-sm leading-snug text-snow-200">A named dealer from day one</span></li>
+          </ul>
+        </div>
+        <div class="rounded-lg border border-white/10 bg-graphite-950/70 p-6 backdrop-blur sm:p-8">
+          <div class="flex items-center gap-3"><span class="icon-box !size-10">{{icon:phone}}</span><div><p class="font-display text-lg text-snow-50">Request a call back</p><p class="text-xs text-snow-300">We call within one working day.</p></div></div>
+          <form data-demo-form class="mt-6 space-y-4">
+            <div><label class="label" for="cta-n">Full name</label><input id="cta-n" type="text" class="field" placeholder="e.g. Farhana Rahman" autocomplete="name" required /></div>
+            <div><label class="label" for="cta-p">Mobile number</label><input id="cta-p" type="tel" class="field" placeholder="+880 1XXX XXXXXX" autocomplete="tel" required /></div>
+            <div><label class="label" for="cta-t">I want to</label><select id="cta-t" class="field" required><option value="" disabled selected>Choose a topic</option><option>Open a BO account</option><option>Ask about fees</option><option>Talk about margin</option><option>Something else</option></select></div>
+            <button type="submit" class="btn btn-accent w-full">{{icon:send}}Request call back</button>
+          </form>
+          <p data-form-ok class="mt-4 hidden text-sm text-bull">Thanks, we will call you.</p>
+          <div class="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-5 text-sm"><a href="{{root}}pages/{{l1}}.html" class="link-arrow !text-sm">{{b1}}</a><a href="{{root}}pages/{{l2}}.html" class="text-snow-300 transition hover:text-accent-300">{{b2}}</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

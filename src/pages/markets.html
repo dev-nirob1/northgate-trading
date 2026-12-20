@@ -1,0 +1,51 @@
+---
+title: Markets — Northgate Securities
+description: Indices, movers, sectors, IPOs and breadth for the Dhaka and Chittagong stock exchanges. Delayed data.
+nav: markets
+---
+{{> page-hero img="534216" crumb="Markets" h1="The whole board, in one place" lead="Indices, movers, sector performance and the IPO calendar. Public data is delayed; clients see live quotes after login."}}
+
+<section class="section">
+  <div class="container-x">
+    <p class="num text-xs text-snow-300/70" data-asof>Loading…</p>
+    <div class="mt-5 grid gap-px overflow-hidden rounded-md border border-white/[0.09] bg-white/[0.09] sm:grid-cols-2 lg:grid-cols-4">
+      <div class="bg-graphite-900 p-5" data-index="DSEX"><p class="num text-[11px] uppercase tracking-[0.16em] text-snow-300">DSEX · Broad</p><p class="num mt-3 text-2xl text-snow-50" data-f="value">—</p><p class="num mt-2 flex items-center gap-3 text-sm"><span data-f="change"></span><span data-f="pct"></span></p></div><div class="bg-graphite-900 p-5" data-index="DS30"><p class="num text-[11px] uppercase tracking-[0.16em] text-snow-300">DS30 · Blue chip</p><p class="num mt-3 text-2xl text-snow-50" data-f="value">—</p><p class="num mt-2 flex items-center gap-3 text-sm"><span data-f="change"></span><span data-f="pct"></span></p></div><div class="bg-graphite-900 p-5" data-index="DSES"><p class="num text-[11px] uppercase tracking-[0.16em] text-snow-300">DSES · Shariah</p><p class="num mt-3 text-2xl text-snow-50" data-f="value">—</p><p class="num mt-2 flex items-center gap-3 text-sm"><span data-f="change"></span><span data-f="pct"></span></p></div><div class="bg-graphite-900 p-5" data-index="CSEASI"><p class="num text-[11px] uppercase tracking-[0.16em] text-snow-300">CSE All Share</p><p class="num mt-3 text-2xl text-snow-50" data-f="value">—</p><p class="num mt-2 flex items-center gap-3 text-sm"><span data-f="change"></span><span data-f="pct"></span></p></div>
+    </div>
+    <div class="pane mt-6" data-chart-group>
+      <div class="pane-head"><span>Index chart</span><span class="hidden sm:inline text-snow-300/60">Hover for values</span></div>
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/[0.09] px-4 py-3">
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Choose index"><button type="button" data-sym="DSEX" class="num rounded-md border border-white/15 px-3 py-1.5 text-xs text-snow-200">DSEX</button><button type="button" data-sym="DS30" class="num rounded-md border border-white/15 px-3 py-1.5 text-xs text-snow-200">DS30</button><button type="button" data-sym="DSES" class="num rounded-md border border-white/15 px-3 py-1.5 text-xs text-snow-200">DSES</button><button type="button" data-sym="CSEASI" class="num rounded-md border border-white/15 px-3 py-1.5 text-xs text-snow-200">CSE ASI</button></div>
+        <div class="flex gap-px overflow-hidden rounded-md border border-white/10" role="group" aria-label="Chart range"><button type="button" data-range="1D" class="num px-3 py-1.5 text-xs text-snow-200">1D</button><button type="button" data-range="1W" class="num px-3 py-1.5 text-xs text-snow-200">1W</button><button type="button" data-range="1M" class="num px-3 py-1.5 text-xs text-snow-200">1M</button><button type="button" data-range="1Y" class="num px-3 py-1.5 text-xs text-snow-200">1Y</button></div>
+      </div>
+      <div class="p-5 sm:p-6"><div data-board class="flex items-end gap-5"><p class="num text-4xl text-snow-50" data-f="value">—</p><p class="num flex items-center gap-3 pb-1 text-sm"><span data-f="change"></span><span data-f="pct"></span></p><p class="num hidden pb-1 text-xs uppercase tracking-[0.16em] text-snow-300 sm:block" data-f="name"></p></div><div class="relative mt-5 h-80" data-chart="DSEX"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt section">
+  <div class="container-x">
+    <div data-aos="fade-up"><p class="kicker">01 / Movers</p><h2 class="h-section mt-5">Biggest moves of the session</h2></div>
+    <div class="pane mt-10" data-aos="fade-up">
+      <nav class="flex border-b border-white/[0.09]" role="tablist" aria-label="Movers"><button type="button" id="mt-g" data-hs-tab="#mp-g" aria-controls="mp-g" role="tab" class="hs-tab-active:border-accent-400 hs-tab-active:text-accent-300 active border-b-2 border-transparent px-6 py-3.5 text-sm font-semibold text-snow-300 transition">Gainers</button><button type="button" id="mt-l" data-hs-tab="#mp-l" aria-controls="mp-l" role="tab" class="hs-tab-active:border-accent-400 hs-tab-active:text-accent-300 border-b-2 border-transparent px-6 py-3.5 text-sm font-semibold text-snow-300 transition">Losers</button><button type="button" id="mt-a" data-hs-tab="#mp-a" aria-controls="mp-a" role="tab" class="hs-tab-active:border-accent-400 hs-tab-active:text-accent-300 border-b-2 border-transparent px-6 py-3.5 text-sm font-semibold text-snow-300 transition">Most active</button></nav>
+      <div id="mp-g" role="tabpanel" aria-labelledby="mt-g" class="overflow-x-auto"><table class="data-table w-full min-w-[760px]"><thead><tr><th>Symbol</th><th>Company</th><th>Sector</th><th class="text-right">LTP</th><th class="text-right">Change</th><th class="text-right">%</th><th class="text-right">Volume</th><th class="text-right">Trend</th></tr></thead><tbody data-table="gainers"></tbody></table></div>
+      <div id="mp-l" role="tabpanel" aria-labelledby="mt-l" class="hidden overflow-x-auto"><table class="data-table w-full min-w-[760px]"><thead><tr><th>Symbol</th><th>Company</th><th>Sector</th><th class="text-right">LTP</th><th class="text-right">Change</th><th class="text-right">%</th><th class="text-right">Volume</th><th class="text-right">Trend</th></tr></thead><tbody data-table="losers"></tbody></table></div>
+      <div id="mp-a" role="tabpanel" aria-labelledby="mt-a" class="hidden overflow-x-auto"><table class="data-table w-full min-w-[760px]"><thead><tr><th>Symbol</th><th>Company</th><th>Sector</th><th class="text-right">LTP</th><th class="text-right">Change</th><th class="text-right">%</th><th class="text-right">Volume</th><th class="text-right">Trend</th></tr></thead><tbody data-table="active"></tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-x grid gap-6 lg:grid-cols-2">
+    <div class="pane" data-aos="fade-up"><div class="pane-head"><span>Sector heatmap</span><span class="text-snow-300/60">% change</span></div><div class="grid auto-rows-fr grid-cols-2 gap-1.5 p-3 sm:grid-cols-4" data-sectors></div></div>
+    <div class="pane" data-aos="fade-up" data-aos-delay="80"><div class="pane-head"><span>IPO calendar</span><span class="text-snow-300/60">Primary market</span></div><div class="overflow-x-auto"><table class="data-table w-full min-w-[620px]"><thead><tr><th>Company</th><th>Sector</th><th class="text-right">Price</th><th class="text-right">Size</th><th>Window</th><th>Status</th></tr></thead><tbody data-ipos></tbody></table></div></div>
+  </div>
+</section>
+
+<section class="section-alt section">
+  <div class="container-x grid gap-12 lg:grid-cols-[300px_1fr]">
+    <div data-aos="fade-up"><p class="kicker">02 / FAQ</p><h2 class="h-section mt-5">Reading market data</h2></div>
+    <div data-aos="fade-up" data-aos-delay="80">{{faq:markets}}</div>
+  </div>
+</section>
+
+{{> cta h2="Trade what you have researched" text="Open a BO account and place your first order." b1="Open account" l1="open-account" b2="Read research" l2="research"}}

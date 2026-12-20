@@ -1,0 +1,64 @@
+<header id="site-header" data-scrolled="false" class="fixed inset-x-0 top-0 z-50 border-b border-white/[0.08] bg-graphite-950/85 text-snow-50 backdrop-blur-md transition-all duration-300">
+  <nav class="container-x flex h-[68px] items-stretch justify-between gap-6" aria-label="Main">
+    <a href="{{root}}index.html" class="flex shrink-0 items-center gap-2.5 self-center" aria-label="Northgate Securities home">{{> logo}}</a>
+
+    <ul class="hidden h-full items-stretch gap-1 lg:flex">
+      <li class="flex items-center"><a href="{{root}}index.html" class="block rounded-md px-3.5 py-2 text-sm font-medium text-snow-200 transition hover:bg-white/[0.05] hover:text-snow-50">Home</a></li>
+      <li class="group static flex items-center">
+        <button type="button" class="mega-trigger flex items-center gap-1.5 rounded-md px-3.5 py-2 text-sm font-medium text-snow-200 transition hover:bg-white/[0.05] hover:text-snow-50 group-hover:bg-white/[0.05] group-focus-within:bg-white/[0.05]" aria-haspopup="true">Services <svg class="size-3.5 transition group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="mega pointer-events-none invisible absolute inset-x-0 top-full opacity-0 transition duration-200 group-hover:pointer-events-auto group-hover:visible group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:visible group-focus-within:opacity-100">
+          <div class="border-b border-white/[0.08] bg-graphite-900 shadow-2xl shadow-black/60"><div class="container-x grid gap-8 py-8 lg:grid-cols-[1fr_1fr_1fr_1.1fr]">
+            <div><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">Trade</p><a href="{{root}}pages/services.html" class="mega-item"><span class="mi-ic">{{icon:chart}}</span><span class="mi-tx"><b>Equity trading</b><small>Web, mobile and dealer desk on DSE and CSE</small></span></a><a href="{{root}}pages/ipo-detail.html" class="mega-item"><span class="mi-ic">{{icon:upload}}</span><span class="mi-tx"><b>IPO applications</b><small>Apply and track allotment</small></span></a></div>
+            <div><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">Grow</p><a href="{{root}}pages/services.html" class="mega-item"><span class="mi-ic">{{icon:briefcase}}</span><span class="mi-tx"><b>Portfolio management</b><small>A written mandate and named manager</small></span></a><a href="{{root}}pages/calculators.html" class="mega-item"><span class="mi-ic">{{icon:percent}}</span><span class="mi-tx"><b>Margin facility</b><small>Leverage with clear call levels</small></span></a></div>
+            <div><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">Tools</p><a href="{{root}}pages/calculators.html" class="mega-item"><span class="mi-ic">{{icon:scale}}</span><span class="mi-tx"><b>Calculators</b><small>Fees, monthly plan, margin</small></span></a><a href="{{root}}pages/downloads.html" class="mega-item"><span class="mi-ic">{{icon:download}}</span><span class="mi-tx"><b>Forms and downloads</b><small>Account forms and policies</small></span></a></div>
+            <a href="{{root}}pages/open-account.html" class="group/f rounded-lg border border-accent-400/30 bg-accent-400/[0.07] p-6 transition hover:bg-accent-400/[0.12]"><p class="num text-[11px] uppercase tracking-[0.18em] text-accent-300">New here</p><p class="mt-3 font-display text-xl text-snow-50">Open a BO account in ten minutes</p><p class="mt-2 text-sm text-snow-300">No account opening charge from us.</p><span class="link-arrow mt-4 !text-xs">Start application</span></a>
+          </div></div>
+        </div>
+      </li>
+      <li class="group static flex items-center">
+        <button type="button" class="mega-trigger flex items-center gap-1.5 rounded-md px-3.5 py-2 text-sm font-medium text-snow-200 transition hover:bg-white/[0.05] hover:text-snow-50 group-hover:bg-white/[0.05] group-focus-within:bg-white/[0.05]" aria-haspopup="true">Markets <svg class="size-3.5 transition group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="mega pointer-events-none invisible absolute inset-x-0 top-full opacity-0 transition duration-200 group-hover:pointer-events-auto group-hover:visible group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:visible group-focus-within:opacity-100">
+          <div class="border-b border-white/[0.08] bg-graphite-900 shadow-2xl shadow-black/60"><div class="container-x grid gap-8 py-8 lg:grid-cols-[1fr_1fr_1.6fr]">
+            <div><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">Explore</p><a href="{{root}}pages/markets.html" class="mega-item"><span class="mi-ic">{{icon:trend}}</span><span class="mi-tx"><b>Market overview</b><small>Indices, movers and sectors</small></span></a><a href="{{root}}pages/stock-detail.html" class="mega-item"><span class="mi-ic">{{icon:search}}</span><span class="mi-tx"><b>Stock quotes</b><small>Price, range and ratios</small></span></a></div>
+            <div><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">Primary</p><a href="{{root}}pages/markets.html" class="mega-item"><span class="mi-ic">{{icon:calendar}}</span><span class="mi-tx"><b>IPO calendar</b><small>Open and upcoming offers</small></span></a><a href="{{root}}pages/ipo-detail.html" class="mega-item"><span class="mi-ic">{{icon:doc}}</span><span class="mi-tx"><b>IPO detail</b><small>Terms and timeline</small></span></a></div>
+            <div class="rounded-lg border border-white/[0.08] bg-graphite-800 p-5" data-board-mini><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">DSEX now</p><div class="mt-3 flex items-end justify-between gap-4" data-index="DSEX"><p class="num text-3xl text-snow-50" data-f="value">—</p><p class="num text-sm" data-f="pct">&nbsp;</p></div><p class="num mt-3 text-[11px] text-snow-300/70" data-asof-short>—</p></div>
+          </div></div>
+        </div>
+      </li>
+      <li class="group static flex items-center">
+        <button type="button" class="mega-trigger flex items-center gap-1.5 rounded-md px-3.5 py-2 text-sm font-medium text-snow-200 transition hover:bg-white/[0.05] hover:text-snow-50 group-hover:bg-white/[0.05] group-focus-within:bg-white/[0.05]" aria-haspopup="true">Learn <svg class="size-3.5 transition group-hover:rotate-180 group-focus-within:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="mega pointer-events-none invisible absolute inset-x-0 top-full opacity-0 transition duration-200 group-hover:pointer-events-auto group-hover:visible group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:visible group-focus-within:opacity-100">
+          <div class="border-b border-white/[0.08] bg-graphite-900 shadow-2xl shadow-black/60"><div class="container-x grid gap-8 py-8 lg:grid-cols-3">
+            <div><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">Research</p><a href="{{root}}pages/research.html" class="mega-item"><span class="mi-ic">{{icon:book}}</span><span class="mi-tx"><b>All research</b><small>Outlooks, company notes, IPO analysis</small></span></a><a href="{{root}}pages/research-article.html" class="mega-item"><span class="mi-ic">{{icon:bolt}}</span><span class="mi-tx"><b>Latest note</b><small>Banking stocks lead DSEX</small></span></a></div>
+            <div><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">Academy</p><a href="{{root}}pages/academy.html" class="mega-item"><span class="mi-ic">{{icon:cap}}</span><span class="mi-tx"><b>Guides</b><small>Beginner to advanced lessons</small></span></a><a href="{{root}}pages/academy.html" class="mega-item"><span class="mi-ic">{{icon:search}}</span><span class="mi-tx"><b>Glossary</b><small>Terms explained simply</small></span></a></div>
+            <div><p class="num text-[11px] uppercase tracking-[0.18em] text-snow-300">Company</p><a href="{{root}}pages/about.html" class="mega-item"><span class="mi-ic">{{icon:building}}</span><span class="mi-tx"><b>About us</b><small>Team, values, timeline</small></span></a><a href="{{root}}pages/security.html" class="mega-item"><span class="mi-ic">{{icon:shield}}</span><span class="mi-tx"><b>Security</b><small>How we protect your assets</small></span></a></div>
+          </div></div>
+        </div>
+      </li>
+      <li class="flex items-center"><a href="{{root}}pages/branches.html" class="block rounded-md px-3.5 py-2 text-sm font-medium text-snow-200 transition hover:bg-white/[0.05] hover:text-snow-50">Branches</a></li>
+      <li class="flex items-center"><a href="{{root}}pages/contact.html" class="block rounded-md px-3.5 py-2 text-sm font-medium text-snow-200 transition hover:bg-white/[0.05] hover:text-snow-50">Contact</a></li>
+    </ul>
+
+    <div class="hidden shrink-0 items-center gap-3 self-center lg:flex">
+      <a href="{{root}}pages/client-login.html" class="btn btn-outline !px-4 !py-2">Log in</a>
+      <a href="{{root}}pages/open-account.html" class="btn btn-accent !px-4 !py-2">Open account</a>
+    </div>
+
+    <button type="button" class="hs-collapse-toggle icon-btn self-center lg:hidden" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation" data-hs-collapse="#site-nav">
+      <svg class="size-5 hs-collapse-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16M4 16h16"/></svg>
+      <svg class="hidden size-5 hs-collapse-open:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </nav>
+  <div id="site-nav" class="hs-collapse hidden w-full overflow-hidden border-t border-white/[0.08] bg-graphite-900 transition-all duration-300 lg:hidden" aria-labelledby="nav-toggle">
+    <div class="container-x max-h-[calc(100vh-68px)] overflow-y-auto py-4">
+      <a href="{{root}}index.html" class="block border-b border-white/10 py-4 font-display text-lg text-snow-50">Home</a>
+      <details class="border-b border-white/10"><summary class="flex cursor-pointer list-none items-center justify-between py-4 font-display text-lg text-snow-50">Services <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary><div class="grid gap-1 pb-4 text-sm"><a class="side-link" href="{{root}}pages/services.html">{{icon:chart}}Equity trading</a><a class="side-link" href="{{root}}pages/services.html">{{icon:briefcase}}Portfolio management</a><a class="side-link" href="{{root}}pages/ipo-detail.html">{{icon:upload}}IPO applications</a><a class="side-link" href="{{root}}pages/calculators.html">{{icon:percent}}Margin and calculators</a></div></details>
+      <details class="border-b border-white/10"><summary class="flex cursor-pointer list-none items-center justify-between py-4 font-display text-lg text-snow-50">Markets <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary><div class="grid gap-1 pb-4 text-sm"><a class="side-link" href="{{root}}pages/markets.html">{{icon:trend}}Market overview</a><a class="side-link" href="{{root}}pages/stock-detail.html">{{icon:search}}Stock quotes</a><a class="side-link" href="{{root}}pages/ipo-detail.html">{{icon:calendar}}IPO calendar</a></div></details>
+      <details class="border-b border-white/10"><summary class="flex cursor-pointer list-none items-center justify-between py-4 font-display text-lg text-snow-50">Learn <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary><div class="grid gap-1 pb-4 text-sm"><a class="side-link" href="{{root}}pages/research.html">{{icon:book}}Research</a><a class="side-link" href="{{root}}pages/academy.html">{{icon:cap}}Academy and glossary</a><a class="side-link" href="{{root}}pages/about.html">{{icon:building}}About us</a><a class="side-link" href="{{root}}pages/security.html">{{icon:shield}}Security</a></div></details>
+      <a href="{{root}}pages/branches.html" class="block border-b border-white/10 py-4 font-display text-lg text-snow-50">Branches</a>
+      <a href="{{root}}pages/contact.html" class="block border-b border-white/10 py-4 font-display text-lg text-snow-50">Contact</a>
+      <div class="mt-5 grid grid-cols-2 gap-3"><a href="{{root}}pages/client-login.html" class="btn btn-outline">Log in</a><a href="{{root}}pages/open-account.html" class="btn btn-accent">Open account</a></div>
+    </div>
+  </div>
+</header>
+<main id="main">

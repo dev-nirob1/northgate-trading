@@ -1,0 +1,55 @@
+---
+title: Calculators — Northgate Securities
+description: Brokerage fee, monthly investment (SIP) and margin calculators.
+nav: services
+---
+{{> page-hero img="4960438" crumb="Calculators" h1="Know the numbers before you trade" lead="Estimate fees, project a monthly investment plan and see how margin changes risk. Results are estimates, not advice."}}
+<section class="section">
+  <div class="container-x grid gap-8 lg:grid-cols-2">
+    <div class="panel p-8" data-calc="brokerage" data-aos="fade-up">
+      <h2 class="flex items-center gap-3 text-2xl"><span class="icon-box !size-10 shrink-0">{{icon:percent}}</span>Brokerage fee</h2>
+      <div class="mt-6 space-y-6">
+        <div><label class="label" for="b-tier">Account tier</label><select id="b-tier" name="tier" class="field"><option value="retail">Retail · 0.40%</option><option value="premier" selected>Premier · 0.30%</option><option value="institutional">Institutional · 0.20%</option></select></div>
+        <div><label class="label" for="b-price">Price per share: ৳ <span data-show="price"></span></label><input id="b-price" name="price" type="range" min="10" max="1000" step="1" value="150" class="range w-full" /></div>
+        <div><label class="label" for="b-qty">Quantity: <span data-show="qty"></span></label><input id="b-qty" name="qty" type="range" min="50" max="20000" step="50" value="500" class="range w-full" /></div>
+      </div>
+      <dl class="num mt-8 divide-y divide-white/10 border-t border-white/10 text-sm">
+        <div class="flex justify-between py-3"><dt class="text-snow-300">Trade value</dt><dd data-out="value" class="text-snow-50"></dd></div>
+        <div class="flex justify-between py-3"><dt class="text-snow-300">Commission (<span data-out="rate"></span>)</dt><dd data-out="fee" class="text-snow-50"></dd></div>
+        <div class="flex justify-between py-3"><dt class="text-snow-300">Total payable</dt><dd data-out="total" class="text-lg text-accent-300"></dd></div>
+        <div class="flex justify-between py-3"><dt class="text-snow-300">Break-even sell price</dt><dd data-out="be" class="text-snow-50"></dd></div>
+      </dl>
+    </div>
+    <div class="panel p-8" data-calc="sip" data-aos="fade-up" data-aos-delay="100">
+      <h2 class="flex items-center gap-3 text-2xl"><span class="icon-box !size-10 shrink-0">{{icon:trend}}</span>Monthly investment plan</h2>
+      <div class="mt-6 space-y-6">
+        <div><label class="label" for="s-m">Monthly amount: ৳ <span data-show="monthly"></span></label><input id="s-m" name="monthly" type="range" min="1000" max="100000" step="500" value="10000" class="range w-full" /></div>
+        <div><label class="label" for="s-y">Years: <span data-show="years"></span></label><input id="s-y" name="years" type="range" min="1" max="30" step="1" value="10" class="range w-full" /></div>
+        <div><label class="label" for="s-r">Assumed annual return: <span data-show="return"></span>%</label><input id="s-r" name="return" type="range" min="1" max="20" step="1" value="10" class="range w-full" /></div>
+      </div>
+      <div class="relative mt-6 h-44" data-sip-chart></div>
+      <dl class="num mt-6 divide-y divide-white/10 border-t border-white/10 text-sm">
+        <div class="flex justify-between py-3"><dt class="text-snow-300">Total invested</dt><dd data-out="invested" class="text-snow-50"></dd></div>
+        <div class="flex justify-between py-3"><dt class="text-snow-300">Estimated gain</dt><dd data-out="gain" class="text-bull"></dd></div>
+        <div class="flex justify-between py-3"><dt class="text-snow-300">Projected value</dt><dd data-out="fv" class="text-lg text-accent-300"></dd></div>
+      </dl>
+    </div>
+    <div class="panel p-8 lg:col-span-2" data-calc="margin" data-aos="fade-up">
+      <div class="grid gap-10 lg:grid-cols-2">
+        <div><h2 class="flex items-center gap-3 text-2xl"><span class="icon-box !size-10 shrink-0">{{icon:scale}}</span>Margin and buying power</h2><p class="mt-3 text-sm text-snow-300/85">Margin magnifies losses as well as gains. This model assumes a margin call when your equity falls below 25% of portfolio value.</p>
+          <div class="mt-6 space-y-6">
+            <div><label class="label" for="m-e">Your equity: ৳ <span data-show="equity"></span></label><input id="m-e" name="equity" type="range" min="50000" max="5000000" step="50000" value="500000" class="range w-full" /></div>
+            <div><label class="label" for="m-r">Loan ratio</label><select id="m-r" name="ratio" class="field"><option value="0.5">0.5 : 1</option><option value="1" selected>1 : 1</option></select></div>
+            <div><label class="label" for="m-i">Interest rate: <span data-show="rate"></span>% a year</label><input id="m-i" name="rate" type="range" min="8" max="18" step="0.5" value="12" class="range w-full" /></div>
+          </div></div>
+        <dl class="num divide-y divide-white/10 self-end border-t border-white/10 text-sm">
+          <div class="flex justify-between py-3"><dt class="text-snow-300">Buying power</dt><dd data-out="power" class="text-lg text-accent-300"></dd></div>
+          <div class="flex justify-between py-3"><dt class="text-snow-300">Loan amount</dt><dd data-out="loan" class="text-snow-50"></dd></div>
+          <div class="flex justify-between py-3"><dt class="text-snow-300">Monthly interest</dt><dd data-out="interest" class="text-snow-50"></dd></div>
+          <div class="flex justify-between py-3"><dt class="text-snow-300">Portfolio fall that triggers a margin call</dt><dd data-out="drop" class="text-bear"></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+{{> cta h2="Numbers look right?" text="Open an account and use the same figures on the live platform." b1="Open account" l1="open-account" b2="Academy" l2="academy"}}

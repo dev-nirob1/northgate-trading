@@ -1,0 +1,383 @@
+{
+  "articles": [
+    {
+      "cat": "market",
+      "label": "Market outlook",
+      "title": "Banking stocks lead DSEX as liquidity returns to the floor",
+      "excerpt": "Turnover climbed for a third session. We look at what is driving flows into private banks and where the resistance sits.",
+      "img": 534216,
+      "date": "16 Dec 2026",
+      "read": "6 min"
+    },
+    {
+      "cat": "company",
+      "label": "Company note",
+      "title": "Pharma earnings: why margins held up despite input costs",
+      "excerpt": "Three listed pharmaceutical names compared on margin, export mix and dividend cover for the latest half-year.",
+      "img": 7567223,
+      "date": "14 Dec 2026",
+      "read": "8 min"
+    },
+    {
+      "cat": "strategy",
+      "label": "Strategy",
+      "title": "A simple monthly plan: building a portfolio with Tk 10,000",
+      "excerpt": "How a small monthly contribution, spread across sectors, can be tracked and rebalanced twice a year.",
+      "img": 6770610,
+      "date": "11 Dec 2026",
+      "read": "5 min"
+    },
+    {
+      "cat": "ipo",
+      "label": "IPO watch",
+      "title": "Reading an IPO prospectus in fifteen minutes",
+      "excerpt": "Six numbers worth checking before you apply: use of proceeds, sponsor holding, NAV, P/E, audit opinion and lock-in.",
+      "img": 4960438,
+      "date": "09 Dec 2026",
+      "read": "7 min"
+    },
+    {
+      "cat": "market",
+      "label": "Market outlook",
+      "title": "Weekly wrap: breadth improves but volumes stay selective",
+      "excerpt": "Advancers outnumbered decliners four days out of five. We break down the week by sector and by turnover.",
+      "img": 186461,
+      "date": "07 Dec 2026",
+      "read": "4 min"
+    },
+    {
+      "cat": "strategy",
+      "label": "Strategy",
+      "title": "Dividend stocks on the DSE: what yield really tells you",
+      "excerpt": "Cash versus stock dividends, tax treatment and why a high yield can be a warning rather than a bargain.",
+      "img": 6120177,
+      "date": "03 Dec 2026",
+      "read": "9 min"
+    }
+  ],
+  "faqs": {
+    "home": [
+      [
+        "How long does it take to open a BO account?",
+        "With a complete form and valid NID, most accounts are active within two working days. You can start online and finish with a short verification call."
+      ],
+      [
+        "What documents do I need?",
+        "A National ID (or passport), two passport-size photographs, a bank account with cheque leaf, your TIN if available, and nominee details."
+      ],
+      [
+        "Is there a minimum amount to start?",
+        "No minimum deposit is set by us. Regulators and the exchange set lot sizes per security, and you can begin with a single share."
+      ],
+      [
+        "Can I trade from my phone?",
+        "Yes. Our web and mobile platform lets you view quotes, place orders and track your portfolio. Orders can also be placed through your dealer."
+      ],
+      [
+        "How are brokerage fees charged?",
+        "Commission is a percentage of the traded value, deducted on settlement. The calculator on our site shows the exact fee before you trade."
+      ]
+    ],
+    "open": [
+      [
+        "Who can open an account?",
+        "Any Bangladeshi resident aged 18 or above. Non-resident Bangladeshis and foreign investors follow a separate process with additional documents."
+      ],
+      [
+        "Do I need to visit a branch?",
+        "No. You can submit the form online, upload documents and complete verification by video call. A branch visit is optional."
+      ],
+      [
+        "What is a BO account?",
+        "A Beneficial Owner account holds your securities in electronic form at the Central Depository Bangladesh Limited (CDBL)."
+      ],
+      [
+        "Are there annual charges?",
+        "The depository charges an annual BO maintenance fee. We do not add any account opening charge on top of regulatory fees."
+      ],
+      [
+        "Can I add a joint holder or nominee?",
+        "Yes. Joint accounts and up to two nominees can be added during opening or later by submitting a change form."
+      ]
+    ],
+    "services": [
+      [
+        "What is margin trading?",
+        "A facility where you borrow against eligible securities to buy more. It increases both gains and losses and is subject to BSEC rules and our risk checks."
+      ],
+      [
+        "Do you manage portfolios for clients?",
+        "Yes. Discretionary portfolio management is available for eligible clients, under a written mandate and with regular reporting."
+      ],
+      [
+        "How do I apply for an IPO through you?",
+        "Choose the offer in your client dashboard, confirm the amount and we submit the application on your behalf within the subscription window."
+      ],
+      [
+        "How are my funds protected?",
+        "Client money is kept in segregated bank accounts, separate from company funds, and securities remain in your own BO account."
+      ]
+    ],
+    "markets": [
+      [
+        "Why is data delayed?",
+        "Exchange data shown on the public site is delayed by 15 minutes. Real-time quotes are available to logged-in clients."
+      ],
+      [
+        "What are DSEX, DS30 and DSES?",
+        "DSEX is the broad index of the Dhaka Stock Exchange, DS30 tracks 30 blue-chip names, and DSES follows Shariah-compliant companies."
+      ],
+      [
+        "When is the market open?",
+        "Trading runs Sunday to Thursday, 10:00 to 14:30 Bangladesh time, excluding public holidays."
+      ]
+    ],
+    "academy": [
+      [
+        "Is the academy free?",
+        "Yes. Guides, glossary and webinars are free for everyone. You do not need an account."
+      ],
+      [
+        "Do you give investment advice in the lessons?",
+        "No. Lessons are educational. Research notes are separate and carry their own disclosures."
+      ],
+      [
+        "Can I practise before using real money?",
+        "Our demo trading mode uses virtual cash and the same order screens as the live platform."
+      ]
+    ],
+    "contact": [
+      [
+        "How quickly will you reply?",
+        "General enquiries are answered within one working day. Dealer desks answer calls during market hours."
+      ],
+      [
+        "Where can I raise a complaint?",
+        "Use the complaints page. We acknowledge within two working days and aim to resolve within fifteen."
+      ]
+    ]
+  },
+  "team": [
+    {
+      "name": "Farhana Rahman",
+      "role": "Chief Executive Officer",
+      "img": 774909,
+      "bio": "Twenty years across capital markets and banking, including a decade on the trading floor."
+    },
+    {
+      "name": "Imran Chowdhury",
+      "role": "Head of Research",
+      "img": 220453,
+      "bio": "Leads a team of analysts covering banks, pharmaceuticals and consumer sectors."
+    },
+    {
+      "name": "Nusrat Jahan",
+      "role": "Head of Compliance",
+      "img": 415829,
+      "bio": "Former regulator. Owns our risk framework, surveillance and client protection policies."
+    },
+    {
+      "name": "Tanvir Ahmed",
+      "role": "Head of Trading",
+      "img": 614810,
+      "bio": "Runs the dealer desks and execution quality across all branches."
+    }
+  ],
+  "guides": [
+    {
+      "level": "Beginner",
+      "time": "10 min",
+      "title": "How the stock market works in Bangladesh",
+      "text": "Exchanges, brokers, CDBL and settlement explained in plain language."
+    },
+    {
+      "level": "Beginner",
+      "time": "8 min",
+      "title": "Your first trade, step by step",
+      "text": "From funding your account to reading an order confirmation."
+    },
+    {
+      "level": "Intermediate",
+      "time": "14 min",
+      "title": "Reading a balance sheet",
+      "text": "Assets, liabilities and equity, and the ratios that matter most."
+    },
+    {
+      "level": "Intermediate",
+      "time": "12 min",
+      "title": "Understanding P/E, EPS and NAV",
+      "text": "How to compare valuation across companies and sectors."
+    },
+    {
+      "level": "Advanced",
+      "time": "18 min",
+      "title": "Position sizing and risk limits",
+      "text": "How much to put in a single stock, and when to cut a loss."
+    },
+    {
+      "level": "Advanced",
+      "time": "16 min",
+      "title": "Margin: how leverage changes the maths",
+      "text": "Margin calls, maintenance levels and worked examples."
+    }
+  ],
+  "glossary": [
+    [
+      "BO account",
+      "Beneficial Owner account. An electronic account that holds your shares at the central depository."
+    ],
+    [
+      "CDBL",
+      "Central Depository Bangladesh Limited, the institution that keeps electronic records of securities ownership."
+    ],
+    [
+      "Circuit breaker",
+      "A daily price limit that stops a stock moving too far up or down within one session."
+    ],
+    [
+      "Dividend yield",
+      "Annual dividend per share divided by the current share price, shown as a percentage."
+    ],
+    [
+      "EPS",
+      "Earnings per share. Net profit divided by the number of shares outstanding."
+    ],
+    [
+      "Lot size",
+      "The minimum quantity in which a security can be traded on the exchange."
+    ],
+    [
+      "Market cap",
+      "Share price multiplied by total shares outstanding. A measure of company size."
+    ],
+    [
+      "NAV",
+      "Net asset value per share. Total assets minus liabilities, divided by shares."
+    ],
+    [
+      "P/E ratio",
+      "Price divided by earnings per share. Shows how much investors pay for each taka of profit."
+    ],
+    [
+      "T+2 settlement",
+      "Trades settle two working days after the trade date, when shares and cash change hands."
+    ]
+  ],
+  "downloads": [
+    {
+      "group": "Account forms",
+      "items": [
+        [
+          "BO account opening form (individual)",
+          "PDF",
+          "420 KB"
+        ],
+        [
+          "BO account opening form (joint)",
+          "PDF",
+          "438 KB"
+        ],
+        [
+          "Nominee change form",
+          "PDF",
+          "180 KB"
+        ],
+        [
+          "Bank account update form",
+          "PDF",
+          "160 KB"
+        ]
+      ]
+    },
+    {
+      "group": "Policies and disclosures",
+      "items": [
+        [
+          "Client agreement",
+          "PDF",
+          "610 KB"
+        ],
+        [
+          "Risk disclosure statement",
+          "PDF",
+          "240 KB"
+        ],
+        [
+          "Fee schedule",
+          "PDF",
+          "120 KB"
+        ],
+        [
+          "Privacy policy",
+          "PDF",
+          "200 KB"
+        ]
+      ]
+    },
+    {
+      "group": "Reports",
+      "items": [
+        [
+          "Annual report 2025",
+          "PDF",
+          "4.2 MB"
+        ],
+        [
+          "Half-year compliance statement",
+          "PDF",
+          "880 KB"
+        ]
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "city": "Dhaka",
+      "name": "Motijheel head office",
+      "address": "Level 9, Northgate Tower, 12 Motijheel C/A, Dhaka 1000",
+      "tel": "+880 2 5555 0100",
+      "hours": "Sun–Thu, 9:30–15:30",
+      "hq": true
+    },
+    {
+      "city": "Dhaka",
+      "name": "Gulshan branch",
+      "address": "House 21, Road 11, Gulshan 1, Dhaka 1212",
+      "tel": "+880 2 5555 0120",
+      "hours": "Sun–Thu, 9:30–15:30",
+      "hq": false
+    },
+    {
+      "city": "Dhaka",
+      "name": "Uttara branch",
+      "address": "Sector 7, Rajlakshmi Complex, Uttara, Dhaka 1230",
+      "tel": "+880 2 5555 0130",
+      "hours": "Sun–Thu, 9:30–15:30",
+      "hq": false
+    },
+    {
+      "city": "Chattogram",
+      "name": "Agrabad branch",
+      "address": "Floor 5, Port Plaza, Agrabad C/A, Chattogram 4100",
+      "tel": "+880 31 555 010",
+      "hours": "Sun–Thu, 9:30–15:30",
+      "hq": false
+    },
+    {
+      "city": "Sylhet",
+      "name": "Zindabazar branch",
+      "address": "Floor 3, Noor Mansion, Zindabazar, Sylhet 3100",
+      "tel": "+880 821 55 510",
+      "hours": "Sun–Thu, 9:30–15:30",
+      "hq": false
+    },
+    {
+      "city": "Rajshahi",
+      "name": "Shaheb Bazar branch",
+      "address": "Floor 2, City Centre, Shaheb Bazar, Rajshahi 6100",
+      "tel": "+880 721 55 510",
+      "hours": "Sun–Thu, 9:30–15:30",
+      "hq": false
+    }
+  ]
+}
